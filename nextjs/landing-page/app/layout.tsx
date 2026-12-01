@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+<<<<<<< HEAD
 import Hola, { ButtonExample } from "./_components/organism/NavBar";
 //cargar contexto del modo claro// modo oscuro
 import { ThemeProvider } from "./_context/Theme";
 import Background from "./_components/atom/Background";
+=======
+import Hola, { ButtonExample } from "./(components)/organism/NavBar";
+>>>>>>> 4dee28577cd397a1bf8f94499fd7fe596587e0ec
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+<<<<<<< HEAD
       <ThemeProvider>
         <body>
           <Background>
@@ -36,6 +41,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Background>
         </body>
       </ThemeProvider>
+=======
+      <body className="min-h-full flex flex-col">
+        <Hola></Hola>
+        <ButtonExample></ButtonExample>
+        {children}
+      </body>
+>>>>>>> 4dee28577cd397a1bf8f94499fd7fe596587e0ec
     </html>
   );
 }
